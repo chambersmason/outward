@@ -13,6 +13,9 @@ keywords = ["interval-arithmetic", "verified-numerics", "proof", "certificate", 
 categories = ["mathematics", "science", "algorithms"]
 include = ["/src", "/python", "/examples", "/tests", "/docs", "/README.md", "/CHANGELOG.md", "/LICENSE-*"]
 
+[dev-dependencies]
+serde_json = "1"
+
 [profile.release]
 opt-level = 3
 codegen-units = 1
