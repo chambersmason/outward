@@ -7,9 +7,14 @@
 
 pub mod ad;
 pub mod dd;
+pub mod interval;
 pub mod linalg;
 pub mod real;
 
+#[cfg(test)]
+mod testutil;
+
 pub use ad::Ad;
 pub use dd::DD;
+pub use interval::Interval;
 pub use real::Real;
