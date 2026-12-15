@@ -6,7 +6,10 @@
 #![warn(missing_docs)]
 
 pub mod ad;
+pub mod bnb;
+pub mod certificate;
 pub mod dd;
+pub mod expr;
 pub mod interval;
 pub mod linalg;
 pub mod real;
@@ -16,5 +19,6 @@ mod testutil;
 
 pub use ad::Ad;
 pub use dd::DD;
+pub use expr::Expr;
 pub use interval::Interval;
 pub use real::Real;
