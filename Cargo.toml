@@ -16,6 +16,9 @@ include = ["/src", "/python", "/examples", "/tests", "/docs", "/README.md", "/CH
 [dev-dependencies]
 serde_json = "1"
 
+[workspace]
+members = ["cli"]
+
 [profile.release]
 opt-level = 3
 codegen-units = 1

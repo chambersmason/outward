@@ -1,0 +1,21 @@
+[package]
+name = "outward-cli"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.86"
+authors = ["Mason Chambers"]
+description = "Command-line prover and certificate tools for the outward library"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/chambersmason/outward"
+readme = "README.md"
+keywords = ["interval-arithmetic", "verified-numerics", "proof", "certificate"]
+categories = ["mathematics", "science", "command-line-utilities"]
+
+[[bin]]
+name = "outward"
+path = "src/main.rs"
+doc = false
+
+[dependencies]
+outward = { version = "0.1.0", path = ".." }
+serde_json = "1"
