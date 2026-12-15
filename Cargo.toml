@@ -1,0 +1,19 @@
+[package]
+name = "outward"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.86"
+authors = ["Mason Chambers"]
+description = "Rigorous interval arithmetic and a branch-and-bound prover whose certificates replay in exact rational arithmetic"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/chambersmason/outward"
+documentation = "https://docs.rs/outward"
+readme = "README.md"
+keywords = ["interval-arithmetic", "verified-numerics", "proof", "certificate", "double-double"]
+categories = ["mathematics", "science", "algorithms"]
+include = ["/src", "/python", "/examples", "/tests", "/docs", "/README.md", "/CHANGELOG.md", "/LICENSE-*"]
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = true
